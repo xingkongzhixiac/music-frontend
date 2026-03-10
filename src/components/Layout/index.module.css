@@ -1,0 +1,22 @@
+.layout {
+  min-height: 100vh;
+}
+
+.logo {
+  height: 32px;
+  margin: 16px;
+  background: rgba(255, 255, 255, 0.2);
+  text-align: center;
+  color: #fff;
+  line-height: 32px;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 6px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.content {
+  margin: 16px;
+  padding-bottom: 80px; /* 为了不被底部播放器遮挡 */
+}

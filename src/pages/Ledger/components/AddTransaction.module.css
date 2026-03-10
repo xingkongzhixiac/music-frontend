@@ -1,0 +1,55 @@
+.container {
+  margin-top: 20px;
+}
+
+.title {
+  margin-bottom: 10px;
+  font-size: 18px;
+  border-bottom: 1px solid #bbb;
+  padding-bottom: 10px;
+}
+
+.formControl {
+  margin-bottom: 15px;
+}
+
+.formControl label {
+  display: block;
+  margin: 10px 0;
+  color: #555;
+  font-weight: 500;
+}
+
+.formControl input {
+  border: 1px solid #dedede;
+  border-radius: 4px;
+  display: block;
+  font-size: 16px;
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box; /* 确保 padding 不撑大宽度 */
+}
+
+.formControl input:focus {
+  outline: none;
+  border-color: #1890ff;
+}
+
+.btn {
+  cursor: pointer;
+  background-color: #1890ff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+  color: #fff;
+  border: 0;
+  display: block;
+  font-size: 16px;
+  margin: 20px 0 30px;
+  padding: 10px;
+  width: 100%;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #40a9ff;
+}
